@@ -1,0 +1,11 @@
+{
+  "name": "rag_v1",
+  "version": "1.0.0",
+  "description": "RAG System v1 - Movie Recommendation with Local LLM",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HMkrtich/rag_uk.git"
+  },
+  "author": "",
+  "license": "MIT"
+}
